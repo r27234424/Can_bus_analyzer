@@ -16,7 +16,7 @@ export default function SessionStatus({ canFiles = [], dbcFile }) {
           <div>
             <p className="text-slate-400 text-xs">CAN Log</p>
 
-            
+            {/* mutiple file upload */}
             <p className="text-white text-sm">
              {canFiles.length > 0
               ? `${canFiles.length} file(s) selected`

@@ -8,7 +8,6 @@ export default function FileUpload() {
 
   return (
     <>
-      {/* <div className="bg-zinc-900 border border-slate-800 rounded-2xl p-6 shadow-lg"> */}
       <div className="space-y-4">
         <h2 className="text-lg font-semibold text-white">Upload Files</h2>
         <h3 className="text-slate-400 text-sm mb-6">
