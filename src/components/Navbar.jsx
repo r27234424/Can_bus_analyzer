@@ -1,4 +1,4 @@
-import { Activity } from "lucide-react";
+// import { Activity } from "lucide-react";
 
 export default function Navbar() {
     return (
